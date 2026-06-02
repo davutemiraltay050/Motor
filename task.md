@@ -1,0 +1,23 @@
+# Motoweb Development Tasks
+
+- `[ ]` 1. Workspace Cleanup & Initialization
+  - `[ ]` Eski backend ve frontend klasörlerini temizle.
+  - `[ ]` Yeni backend klasörünü oluştur ve Node.js projesi olarak başlat (`npm init`).
+  - `[ ]` Yeni frontend klasörünü oluştur (Vite + React).
+- `[ ]` 2. Backend Development (Express + SQLite)
+  - `[ ]` Gerekli paketleri kur (`express`, `sqlite`, `sqlite3`, `cors`, `jsonwebtoken`, `bcryptjs`).
+  - `[ ]` `database/db.js` dosyasını oluştur ve tabloları (Users, Motorcycles, Reviews) kur.
+  - `[ ]` Örnek motosiklet verilerini veritabanına ekleme fonksiyonunu yaz.
+  - `[ ]` `server.js` ve temel Express middleware'lerini yapılandır.
+  - `[ ]` Auth rotalarını (`/api/auth/register`, `/api/auth/login`) oluştur.
+  - `[ ]` Motosiklet rotalarını (`/api/motorcycles`) oluştur.
+  - `[ ]` Yorum rotalarını (`/api/reviews`) oluştur.
+- `[ ]` 3. Frontend Development (React + Vite)
+  - `[ ]` Gerekli paketleri kur (`react-router-dom`, `axios`, ikonlar).
+  - `[ ]` Modern ve premium tasarım için `index.css` dosyasını oluştur (glassmorphism, dark mode).
+  - `[ ]` Sayfaları oluştur (`Home`, `MotorcycleList`, `MotorcycleDetail`, `Compare`, `Login`, `Register`, `AdminDashboard`).
+  - `[ ]` Sayfalar arası yönlendirme (React Router) yapısını kur.
+  - `[ ]` API entegrasyonlarını tamamla (Arama, listeleme, detay, giriş/kayıt, karşılaştırma).
+- `[ ]` 4. Integration & Testing
+  - `[ ]` Uygulamanın sorunsuz çalıştığından emin ol.
+  - `[ ]` Walkthrough (kılavuz) dökümanı hazırla.
